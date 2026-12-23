@@ -40,7 +40,7 @@
   <tr>
     <td width="50%" valign="top">
       <!-- Ganti src dengan screenshot asli di folder ./assets/ -->
-      <img src="https://via.placeholder.com/600x340.png?text=Screenshot+testaccino" width="100%" />
+     <img width="677" height="425" alt="Screenshot at Dec 15 05-25-02" src="https://github.com/user-attachments/assets/5d528d06-f2ca-4a6f-b875-195abd989ee2" />
       <h3>☕ testaccino</h3>
       <p>Aplikasi desktop open-source untuk merekam interaksi browser (klik, input, navigasi) dengan <i>multi-layer selector</i> (ARIA, CSS, XPath) dan memutar ulang pengujian lintas browser.</p>
       <p>
